@@ -11,4 +11,5 @@ public class Expense {
         this.id = id; this.amount = amount; this.category = category;
         this.description = description; this.date = date;
     }
+    
 }
