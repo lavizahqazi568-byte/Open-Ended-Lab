@@ -9,6 +9,7 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import com.google.android.material.button.MaterialButton;
 
+
 public class AddExpenseActivity extends AppCompatActivity {
     private EditText amount, description;
     private Spinner category;
