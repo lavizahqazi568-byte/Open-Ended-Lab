@@ -15,10 +15,12 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.Holder
     @NonNull @Override public Holder onCreateViewHolder(@NonNull ViewGroup parent, int type) {
         return new Holder(LayoutInflater.from(parent.getContext()).inflate(R.layout.item_category, parent, false));
     }
+    
     @Override public void onBindViewHolder(@NonNull Holder h, int position) {
         String[] row=data.get(position); h.category.setText(row[0]);
         h.amount.setText(String.format(Locale.getDefault(), "Rs. %.2f", Double.parseDouble(row[1])));
     }
+    
     @Override public int getItemCount() { return data.size(); }
     static class Holder extends RecyclerView.ViewHolder {
         TextView category, amount;
