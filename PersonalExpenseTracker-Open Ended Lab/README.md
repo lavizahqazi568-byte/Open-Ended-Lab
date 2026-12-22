@@ -5,6 +5,7 @@ A beginner-friendly Android application built with **Java, XML, SQLite, and Recy
 ## Problem statement
 Many students and individuals lose track of small daily purchases. This app provides a simple offline way to record expenses, categorize them, and understand monthly spending.
 
+
 ## Features
 - Add an expense with amount, category, and description.
 - View all saved expenses in a RecyclerView.
