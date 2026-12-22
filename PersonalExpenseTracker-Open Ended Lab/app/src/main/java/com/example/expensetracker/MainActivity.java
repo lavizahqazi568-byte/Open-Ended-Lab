@@ -11,6 +11,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.google.android.material.button.MaterialButton;
 import java.util.Locale;
 
+
 public class MainActivity extends AppCompatActivity {
     private DatabaseHelper db;
     private TextView tvTotal;
