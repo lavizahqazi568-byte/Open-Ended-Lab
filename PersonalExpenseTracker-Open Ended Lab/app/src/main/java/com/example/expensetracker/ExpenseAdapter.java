@@ -37,6 +37,7 @@ public class ExpenseAdapter extends RecyclerView.Adapter<ExpenseAdapter.Holder> 
             return true;
         });
     }
+    
     @Override public int getItemCount() { return items.size(); }
     static class Holder extends RecyclerView.ViewHolder {
         TextView description, meta, amount;
