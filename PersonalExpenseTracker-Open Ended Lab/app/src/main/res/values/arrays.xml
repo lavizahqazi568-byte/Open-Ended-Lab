@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="categories">
+        <item>Food</item><item>Transport</item><item>Education</item>
+        <item>Shopping</item><item>Bills</item><item>Health</item><item>Other</item>
+    </string-array>
+</resources>

@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background" android:padding="20dp">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Personal Expense Tracker" android:textSize="24sp"
+        android:textStyle="bold" android:textColor="@color/text_primary" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Track where your money goes" android:textSize="14sp"
+        android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" app:cardBackgroundColor="@color/blue"
+        app:cardCornerRadius="18dp" app:strokeWidth="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TOTAL SPENT THIS MONTH" android:textColor="#DBEAFE" android:textSize="12sp"/>
+            <TextView android:id="@+id/tvTotal" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Rs. 0.00"
+                android:textColor="@color/white" android:textSize="32sp" android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginTop="22dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Recent expenses" android:textSize="18sp"
+            android:textStyle="bold" android:textColor="@color/text_primary"/>
+        <Button android:id="@+id/btnSummary" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Summary"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvExpenses" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:paddingTop="8dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAdd" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="+ Add expense"
+        android:textSize="16sp" android:padding="14dp" app:cornerRadius="14dp"/>
+</LinearLayout>
